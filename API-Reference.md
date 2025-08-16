@@ -111,3 +111,21 @@ Currently, `controller` does nothing.
 ********************************************************************************
 
 _Apart from the libraries and functions mentioned above, the remaining Lua API remains missing for sandboxing and security purposes._
+
+********************************************************************************
+## Command-Line Reference
+
+Below is a list of the current command-line flags and command-line syntax used for V-GAME.
+
+```bash
+vgame <game_path> [-f, --flags]
+```
+
+### `<game_path>`
+The path to the game you want to play. If `<game_path>` is a directory, then V-GAME will attempt to find the file named `init.lua` within the directory. If `<game_path>` points to a file, yet doesn't have a Lua file extension, then the Lua file extension will be auto-inserted to the end of the file name.
+
+### `-f`, `--fullscreen`
+Runs V-GAME in full-screen mode.
+
+### `-h`, `--help`
+Displays the help dialogue.
