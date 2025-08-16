@@ -6,5 +6,6 @@ The entire runtime was written using C and Raylib, and the console uses an incre
 
 * All graphics are drawn through a set of immediate-mode commands, and you only have the ability to call 255 of them (not counting `graphics.draw()`, which resets the command count).
 * When it comes down to input, you only have a set of 12 pre-defined buttons.
+* All games require some kind of "interrupt" function in order to run properly, otherwise, the program will lock up and crash.
 
 V-GAME isn't finished yet, but more features are along the way. Please stay tuned!
