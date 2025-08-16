@@ -22,7 +22,7 @@ Apart from the functions above, the rest of Lua's base library remains untouched
 
 ### `sleep(frames)`
 Stops the code from executing for the given amount of frames. `sleep(60)` is equivalent to sleeping for 1 second, since the frame rate is capped at 60 FPS.  
-**This function will interrupt the program upon called!**
+**This function will interrupt the program upon called! You must call this function or another function that interrupts, or else the program will freeze.**
 
 ### `type(value)`
 Returns the type of the given value. Unlike Lua's `type()` function, V-GAME's `type()` function allows you to define custom types by defining an optional `__type` field within a table. If the `__type` field within a table is defined, this function will return the value of the `__type` field within the table. Otherwise, it will return `"table"` for all other tables. Be weary, though, as this function will throw an error if the `__type` field is not a string.
@@ -53,7 +53,7 @@ Returns the aspect ratio of V-GAME's screen, in the form of a number equal to `g
 
 ### `graphics.draw()`
 Executes all draw commands.  
-**This function will interrupt the program upon called!**
+**This function will interrupt the program upon called! You must call this function or another function that interrupts, or else the program will freeze.**
 
 ### `graphics.clear()`
 Clears the screen after a call to `graphics.draw()`.
